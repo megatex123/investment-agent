@@ -1,0 +1,103 @@
+2026-06-27 09:25:35,367 [INFO] __main__: Investment Monitoring Agent starting
+2026-06-27 09:25:46,112 [ERROR] telegram_utils: Telegram API error 404: {"ok":false,"error_code":404,"description":"Not Found"}
+2026-06-27 09:25:46,114 [INFO] apscheduler.scheduler: Adding job tentatively -- it will be properly scheduled when the scheduler starts
+2026-06-27 09:25:46,114 [INFO] apscheduler.scheduler: Adding job tentatively -- it will be properly scheduled when the scheduler starts
+2026-06-27 09:25:46,115 [INFO] apscheduler.scheduler: Adding job tentatively -- it will be properly scheduled when the scheduler starts
+2026-06-27 09:25:46,115 [INFO] __main__: Scheduler created. Jobs: ['daily_report', 'hourly_price_alerts', 'weekly_dividend_check']
+2026-06-27 09:25:46,115 [INFO] apscheduler.scheduler: Added job "job_daily_report" to job store "default"
+2026-06-27 09:25:46,115 [INFO] apscheduler.scheduler: Added job "job_hourly_price_alerts" to job store "default"
+2026-06-27 09:25:46,116 [INFO] apscheduler.scheduler: Added job "job_weekly_dividend_check" to job store "default"
+2026-06-27 09:25:46,116 [INFO] apscheduler.scheduler: Scheduler started
+2026-06-27 09:26:16,198 [INFO] apscheduler.scheduler: Scheduler has been shut down
+2026-06-27 09:26:16,838 [ERROR] telegram_utils: Telegram API error 404: {"ok":false,"error_code":404,"description":"Not Found"}
+2026-06-27 09:26:16,839 [INFO] __main__: Agent stopped
+2026-06-27 09:26:17,575 [INFO] __main__: Investment Monitoring Agent starting
+2026-06-27 09:26:18,272 [ERROR] telegram_utils: Telegram API error 404: {"ok":false,"error_code":404,"description":"Not Found"}
+2026-06-27 09:26:18,273 [INFO] apscheduler.scheduler: Adding job tentatively -- it will be properly scheduled when the scheduler starts
+2026-06-27 09:26:18,274 [INFO] apscheduler.scheduler: Adding job tentatively -- it will be properly scheduled when the scheduler starts
+2026-06-27 09:26:18,274 [INFO] apscheduler.scheduler: Adding job tentatively -- it will be properly scheduled when the scheduler starts
+2026-06-27 09:26:18,274 [INFO] __main__: Scheduler created. Jobs: ['daily_report', 'hourly_price_alerts', 'weekly_dividend_check']
+2026-06-27 09:26:18,274 [INFO] apscheduler.scheduler: Added job "job_daily_report" to job store "default"
+2026-06-27 09:26:18,275 [INFO] apscheduler.scheduler: Added job "job_hourly_price_alerts" to job store "default"
+2026-06-27 09:26:18,275 [INFO] apscheduler.scheduler: Added job "job_weekly_dividend_check" to job store "default"
+2026-06-27 09:26:18,275 [INFO] apscheduler.scheduler: Scheduler started
+2026-06-27 10:31:24,964 [INFO] apscheduler.scheduler: Scheduler has been shut down
+2026-06-27 10:31:25,602 [ERROR] telegram_utils: Telegram API error 404: {"ok":false,"error_code":404,"description":"Not Found"}
+2026-06-27 10:31:25,603 [INFO] __main__: Agent stopped
+2026-06-27 10:31:26,278 [INFO] __main__: Investment Monitoring Agent starting
+2026-06-27 10:31:27,139 [INFO] apscheduler.scheduler: Adding job tentatively -- it will be properly scheduled when the scheduler starts
+2026-06-27 10:31:27,140 [INFO] apscheduler.scheduler: Adding job tentatively -- it will be properly scheduled when the scheduler starts
+2026-06-27 10:31:27,140 [INFO] apscheduler.scheduler: Adding job tentatively -- it will be properly scheduled when the scheduler starts
+2026-06-27 10:31:27,140 [INFO] __main__: Scheduler created. Jobs: ['daily_report', 'hourly_price_alerts', 'weekly_dividend_check']
+2026-06-27 10:31:27,140 [INFO] apscheduler.scheduler: Added job "job_daily_report" to job store "default"
+2026-06-27 10:31:27,140 [INFO] apscheduler.scheduler: Added job "job_hourly_price_alerts" to job store "default"
+2026-06-27 10:31:27,141 [INFO] apscheduler.scheduler: Added job "job_weekly_dividend_check" to job store "default"
+2026-06-27 10:31:27,141 [INFO] apscheduler.scheduler: Scheduler started
+2026-06-27 14:15:29,657 [INFO] apscheduler.scheduler: Scheduler has been shut down
+2026-06-27 14:15:30,487 [INFO] __main__: Agent stopped
+2026-06-27 14:15:31,352 [INFO] __main__: Investment Monitoring Agent starting
+2026-06-27 14:15:32,123 [INFO] apscheduler.scheduler: Adding job tentatively -- it will be properly scheduled when the scheduler starts
+2026-06-27 14:15:32,124 [INFO] apscheduler.scheduler: Adding job tentatively -- it will be properly scheduled when the scheduler starts
+2026-06-27 14:15:32,124 [INFO] apscheduler.scheduler: Adding job tentatively -- it will be properly scheduled when the scheduler starts
+2026-06-27 14:15:32,125 [INFO] __main__: Scheduler created. Jobs: ['daily_report', 'hourly_price_alerts', 'weekly_dividend_check']
+2026-06-27 14:15:32,125 [INFO] apscheduler.scheduler: Added job "job_daily_report" to job store "default"
+2026-06-27 14:15:32,126 [INFO] apscheduler.scheduler: Added job "job_hourly_price_alerts" to job store "default"
+2026-06-27 14:15:32,126 [INFO] apscheduler.scheduler: Added job "job_weekly_dividend_check" to job store "default"
+2026-06-27 14:15:32,126 [INFO] apscheduler.scheduler: Scheduler started
+2026-06-27 21:06:31,704 [INFO] apscheduler.scheduler: Scheduler has been shut down
+2026-06-27 21:06:32,517 [INFO] __main__: Agent stopped
+2026-06-27 21:06:33,701 [INFO] __main__: Investment Monitoring Agent starting
+2026-06-27 21:06:34,560 [INFO] __main__: Telegram verified
+2026-06-27 21:06:35,365 [INFO] apscheduler.scheduler: Adding job tentatively -- it will be properly scheduled when the scheduler starts
+2026-06-27 21:06:35,366 [INFO] apscheduler.scheduler: Adding job tentatively -- it will be properly scheduled when the scheduler starts
+2026-06-27 21:06:35,366 [INFO] apscheduler.scheduler: Adding job tentatively -- it will be properly scheduled when the scheduler starts
+2026-06-27 21:06:35,367 [INFO] apscheduler.scheduler: Adding job tentatively -- it will be properly scheduled when the scheduler starts
+2026-06-27 21:06:35,367 [INFO] apscheduler.scheduler: Adding job tentatively -- it will be properly scheduled when the scheduler starts
+2026-06-27 21:06:35,367 [INFO] __main__: Scheduler created. Jobs: ['daily_report', 'hourly_price_alerts', 'ex_dividend_check', 'weekly_summary', 'midnight_snapshot']
+2026-06-27 21:06:35,368 [INFO] apscheduler.scheduler: Added job "job_daily_report" to job store "default"
+2026-06-27 21:06:35,368 [INFO] apscheduler.scheduler: Added job "job_hourly_price_alerts" to job store "default"
+2026-06-27 21:06:35,369 [INFO] apscheduler.scheduler: Added job "job_ex_dividend_check" to job store "default"
+2026-06-27 21:06:35,369 [INFO] apscheduler.scheduler: Added job "job_weekly_summary" to job store "default"
+2026-06-27 21:06:35,369 [INFO] apscheduler.scheduler: Added job "job_midnight_snapshot" to job store "default"
+2026-06-27 21:06:35,370 [INFO] apscheduler.scheduler: Scheduler started
+2026-06-27 21:10:38,172 [INFO] apscheduler.scheduler: Scheduler has been shut down
+2026-06-27 21:10:39,124 [INFO] __main__: Agent stopped
+2026-06-27 21:10:40,434 [INFO] __main__: Investment Monitoring Agent starting
+2026-06-27 21:10:41,246 [INFO] __main__: Telegram verified
+2026-06-27 21:10:42,070 [INFO] apscheduler.scheduler: Adding job tentatively -- it will be properly scheduled when the scheduler starts
+2026-06-27 21:10:42,071 [INFO] apscheduler.scheduler: Adding job tentatively -- it will be properly scheduled when the scheduler starts
+2026-06-27 21:10:42,071 [INFO] apscheduler.scheduler: Adding job tentatively -- it will be properly scheduled when the scheduler starts
+2026-06-27 21:10:42,072 [INFO] apscheduler.scheduler: Adding job tentatively -- it will be properly scheduled when the scheduler starts
+2026-06-27 21:10:42,072 [INFO] apscheduler.scheduler: Adding job tentatively -- it will be properly scheduled when the scheduler starts
+2026-06-27 21:10:42,072 [INFO] __main__: Scheduler created. Jobs: ['daily_report', 'hourly_price_alerts', 'ex_dividend_check', 'weekly_summary', 'midnight_snapshot']
+2026-06-27 21:10:42,073 [INFO] apscheduler.scheduler: Added job "job_daily_report" to job store "default"
+2026-06-27 21:10:42,073 [INFO] apscheduler.scheduler: Added job "job_hourly_price_alerts" to job store "default"
+2026-06-27 21:10:42,074 [INFO] apscheduler.scheduler: Added job "job_ex_dividend_check" to job store "default"
+2026-06-27 21:10:42,074 [INFO] apscheduler.scheduler: Added job "job_weekly_summary" to job store "default"
+2026-06-27 21:10:42,075 [INFO] apscheduler.scheduler: Added job "job_midnight_snapshot" to job store "default"
+2026-06-27 21:10:42,075 [INFO] apscheduler.scheduler: Scheduler started
+2026-06-27 21:11:13,142 [INFO] apscheduler.scheduler: Scheduler has been shut down
+2026-06-27 21:11:14,015 [INFO] __main__: Agent stopped
+2026-06-27 21:11:15,030 [INFO] __main__: Investment Monitoring Agent starting
+2026-06-27 21:11:15,884 [INFO] __main__: Telegram verified
+2026-06-27 21:11:16,678 [INFO] apscheduler.scheduler: Adding job tentatively -- it will be properly scheduled when the scheduler starts
+2026-06-27 21:11:16,678 [INFO] apscheduler.scheduler: Adding job tentatively -- it will be properly scheduled when the scheduler starts
+2026-06-27 21:11:16,679 [INFO] apscheduler.scheduler: Adding job tentatively -- it will be properly scheduled when the scheduler starts
+2026-06-27 21:11:16,679 [INFO] apscheduler.scheduler: Adding job tentatively -- it will be properly scheduled when the scheduler starts
+2026-06-27 21:11:16,679 [INFO] apscheduler.scheduler: Adding job tentatively -- it will be properly scheduled when the scheduler starts
+2026-06-27 21:11:16,679 [INFO] __main__: Scheduler created. Jobs: ['daily_report', 'hourly_price_alerts', 'ex_dividend_check', 'weekly_summary', 'midnight_snapshot']
+2026-06-27 21:11:16,680 [INFO] apscheduler.scheduler: Added job "job_daily_report" to job store "default"
+2026-06-27 21:11:16,680 [INFO] apscheduler.scheduler: Added job "job_hourly_price_alerts" to job store "default"
+2026-06-27 21:11:16,680 [INFO] apscheduler.scheduler: Added job "job_ex_dividend_check" to job store "default"
+2026-06-27 21:11:16,680 [INFO] apscheduler.scheduler: Added job "job_weekly_summary" to job store "default"
+2026-06-27 21:11:16,680 [INFO] apscheduler.scheduler: Added job "job_midnight_snapshot" to job store "default"
+2026-06-27 21:11:16,680 [INFO] apscheduler.scheduler: Scheduler started
+2026-06-28 00:00:00,001 [INFO] apscheduler.executors.default: Running job "job_midnight_snapshot (trigger: cron[hour='0', minute='0'], next run at: 2026-06-29 00:00:00 +08)" (scheduled at 2026-06-28 00:00:00+08:00)
+2026-06-28 00:00:00,002 [INFO] scheduler: Running midnight Obsidian snapshot
+2026-06-28 00:00:02,458 [INFO] apscheduler.executors.default: Job "job_midnight_snapshot (trigger: cron[hour='0', minute='0'], next run at: 2026-06-29 00:00:00 +08)" executed successfully
+2026-06-28 08:00:00,002 [INFO] apscheduler.executors.default: Running job "job_daily_report (trigger: cron[hour='8', minute='0'], next run at: 2026-06-29 08:00:00 +08)" (scheduled at 2026-06-28 08:00:00+08:00)
+2026-06-28 08:00:00,002 [INFO] apscheduler.executors.default: Running job "job_weekly_summary (trigger: cron[day_of_week='sun', hour='8', minute='0'], next run at: 2026-07-05 08:00:00 +08)" (scheduled at 2026-06-28 08:00:00+08:00)
+2026-06-28 08:00:00,003 [INFO] scheduler: Running daily report
+2026-06-28 08:00:00,003 [INFO] scheduler: Running weekly summary
+2026-06-28 08:00:02,805 [INFO] apscheduler.executors.default: Job "job_weekly_summary (trigger: cron[day_of_week='sun', hour='8', minute='0'], next run at: 2026-07-05 08:00:00 +08)" executed successfully
+2026-06-28 08:00:05,268 [INFO] apscheduler.executors.default: Job "job_daily_report (trigger: cron[hour='8', minute='0'], next run at: 2026-06-29 08:00:00 +08)" executed successfully
