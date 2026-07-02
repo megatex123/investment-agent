@@ -1,5 +1,5 @@
+import sys; sys.path.insert(0, '/home/penyahpepijat/py314-packages')
 import logging
-import sys
 from dotenv import load_dotenv
 
 load_dotenv()
