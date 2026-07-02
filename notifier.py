@@ -1,132 +1,73 @@
 import logging
 from datetime import datetime, timezone, timedelta
-from typing import Optional
 
 from telegram_utils import send_message
 
 log = logging.getLogger(__name__)
 
 MYT = timezone(timedelta(hours=8))
-SEP = '─' * 21
+SEP = '─' * 22
 
 
-def _fmt_price(price: Optional[float]) -> str:
-    return f'RM{price:.4f}' if price else 'N/A'
-
-
-def _fmt_change(pct: Optional[float]) -> str:
+def _fmt_change(pct, label='') -> str:
     if pct is None:
-        return ''
-    sign = '+' if pct >= 0 else ''
-    return f' ({sign}{pct:.2f}%)'
+        return 'N/A'
+    arrow = '▲' if pct >= 0 else '▼'
+    sign  = '+' if pct >= 0 else ''
+    return f'{arrow} {sign}{pct:.2f}% {label}'.strip()
 
 
-def send_daily_report(report: dict) -> None:
+def send_daily_report(products: list[dict]) -> None:
     now   = datetime.now(MYT).strftime('%Y-%m-%d %H:%M MYT')
-    lines = [f'📊 Daily Portfolio Report', f'{SEP}']
-
-    for h in report['holdings']:
-        price  = h.get('current_price')
-        change = h.get('daily_change')
-        lines.append(f"💼 {h['name']}: {_fmt_price(price)}{_fmt_change(change)}")
-
+    lines = [
+        '📊 Top 3 ETF Tracker Report',
+        f'🕐 {now}',
+        SEP,
+    ]
+    for p in products:
+        price = f"RM{p['price']:.4f}" if p['price'] else 'N/A'
+        daily = _fmt_change(p.get('daily_change'), '(1D)')
+        ytd   = _fmt_change(p.get('ytd_change'), '(YTD)')
+        lines += [
+            f"📈 {p['name']} ({p['code']})",
+            f"   💰 {price}  {daily}",
+            f"   📅 YTD: {ytd}",
+            f"   ℹ️ {p['description']}",
+            '',
+        ]
     lines += [
         SEP,
-        f"💰 Portfolio: RM{report['total_value']:.2f}",
-        f"📈 Monthly Income: RM{report['total_monthly_income']:.2f}",
-        f"🎯 Target Progress: {report['progress_pct']:.1f}%",
-        SEP,
+        '⚠️ Data for information only. Not investment advice.',
+        '🌐 dashboard.percubaan.com',
     ]
-
-    # Next ex-dividend
-    upcoming = [
-        (h['name'], h['ex_date'])
-        for h in report['holdings']
-        if h.get('ex_date')
-    ]
-    if upcoming:
-        upcoming.sort(key=lambda x: x[1])
-        name, ex_date = upcoming[0]
-        if ex_date.tzinfo is None:
-            ex_date = ex_date.replace(tzinfo=timezone.utc)
-        days = (ex_date - datetime.now(timezone.utc)).days
-        lines.append(f'📅 Next dividend: {name} in {days} days')
-    else:
-        lines.append('📅 Next dividend: — ')
-
-    lines.append('🌐 dashboard.percubaan.com')
-
     send_message('\n'.join(lines))
 
 
-def send_price_alert(reit: str, drop_pct: float, price: float, div_yield: float) -> None:
-    msg = (
-        f'⚠️ Price Alert — {reit}\n'
-        f'{SEP}\n'
-        f'📉 Drop: -{drop_pct:.2f}%\n'
-        f'💰 Current: RM{price:.4f}\n'
-        f'📊 Yield: {div_yield * 100:.2f}%\n'
-        f'🌐 dashboard.percubaan.com'
-    )
-    send_message(msg)
-
-
-def send_dividend_alert(reit: str, ex_date: datetime, amount_per_unit: float, your_payout: float) -> None:
-    if ex_date.tzinfo is None:
-        ex_date = ex_date.replace(tzinfo=timezone.utc)
-    days  = (ex_date - datetime.now(timezone.utc)).days
-    dstr  = ex_date.strftime('%Y-%m-%d')
-    msg = (
-        f'💵 Dividend Alert — {reit}\n'
-        f'{SEP}\n'
-        f'📅 Ex-date: {dstr} (in {days} days)\n'
-        f'💰 Per unit: RM{amount_per_unit:.4f}\n'
-        f'💼 Your payout: RM{your_payout:.2f}\n'
-        f'🌐 dashboard.percubaan.com'
-    )
-    send_message(msg)
-
-
-def send_weekly_summary(report: dict) -> None:
+def send_weekly_report(products: list[dict]) -> None:
+    now   = datetime.now(MYT).strftime('%Y-%m-%d')
     lines = [
-        '📊 Weekly Portfolio Summary',
-        SEP,
-        f"💼 Portfolio Value: RM{report['total_value']:.2f}",
-        f"📈 Total G/L: RM{report['total_gain_loss']:+.2f} ({report['total_gain_loss_pct']:+.1f}%)",
-        f"💰 Monthly Income: RM{report['total_monthly_income']:.2f}",
-        f"🎯 Progress: {report['progress_pct']:.1f}% of RM{report['target_monthly']:.0f}/month",
+        '📊 Weekly ETF Tracker Summary',
+        f'📅 Week of {now}',
         SEP,
     ]
-    for h in report['holdings']:
-        lines.append(
-            f"  {h['name']}: {_fmt_price(h.get('current_price'))} "
-            f"| Yield {h['div_yield'] * 100:.2f}% "
-            f"| RM{h['monthly_income']:.2f}/mo"
-        )
-    lines.append('🌐 dashboard.percubaan.com')
+    for p in products:
+        price = f"RM{p['price']:.4f}" if p['price'] else 'N/A'
+        ytd   = _fmt_change(p.get('ytd_change'), '(YTD)')
+        lines.append(f"• {p['name']}: {price}  {ytd}")
+    lines += [
+        SEP,
+        '⚠️ For information only. Not investment advice.',
+    ]
     send_message('\n'.join(lines))
 
 
-def send_purchase_confirmation(reit: str, units: int, price: float, total_cost: float) -> None:
-    msg = (
-        f'✅ Purchase Confirmed — {reit}\n'
-        f'{SEP}\n'
-        f'📦 Units: {units:,}\n'
-        f'💰 Price: RM{price:.4f}\n'
-        f'💳 Total Cost: RM{total_cost:.2f}\n'
-        f'🌐 dashboard.percubaan.com'
-    )
-    send_message(msg)
-
-
-def send_startup(holdings: dict) -> None:
-    names = ', '.join(holdings.keys())
-    msg = (
-        f'🤖 Investment Agent Online\n'
+def send_startup() -> None:
+    names = ', '.join(['KLCI ETF', 'MyETF Dow Jones', 'CIMB FTSE Asean 40'])
+    send_message(
+        f'🤖 ETF Tracker Online\n'
         f'{SEP}\n'
         f'📊 Tracking: {names}\n'
-        f'🎯 Target: RM200/month\n'
-        f'⏰ Daily report: 8:00am KL time\n'
+        f'⏰ Daily report: 8:00am MYT\n'
+        f'⚠️ Market data only — not investment advice\n'
         f'🌐 dashboard.percubaan.com'
     )
-    send_message(msg)

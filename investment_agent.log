@@ -101,3 +101,197 @@
 2026-06-28 08:00:00,003 [INFO] scheduler: Running weekly summary
 2026-06-28 08:00:02,805 [INFO] apscheduler.executors.default: Job "job_weekly_summary (trigger: cron[day_of_week='sun', hour='8', minute='0'], next run at: 2026-07-05 08:00:00 +08)" executed successfully
 2026-06-28 08:00:05,268 [INFO] apscheduler.executors.default: Job "job_daily_report (trigger: cron[hour='8', minute='0'], next run at: 2026-06-29 08:00:00 +08)" executed successfully
+2026-06-29 00:00:00,011 [INFO] apscheduler.executors.default: Running job "job_midnight_snapshot (trigger: cron[hour='0', minute='0'], next run at: 2026-06-30 00:00:00 +08)" (scheduled at 2026-06-29 00:00:00+08:00)
+2026-06-29 00:00:00,015 [INFO] scheduler: Running midnight Obsidian snapshot
+2026-06-29 00:00:01,882 [INFO] apscheduler.executors.default: Job "job_midnight_snapshot (trigger: cron[hour='0', minute='0'], next run at: 2026-06-30 00:00:00 +08)" executed successfully
+2026-06-29 08:00:00,002 [INFO] apscheduler.executors.default: Running job "job_daily_report (trigger: cron[hour='8', minute='0'], next run at: 2026-06-30 08:00:00 +08)" (scheduled at 2026-06-29 08:00:00+08:00)
+2026-06-29 08:00:00,002 [INFO] scheduler: Running daily report
+2026-06-29 08:00:00,004 [INFO] apscheduler.executors.default: Running job "job_ex_dividend_check (trigger: cron[day_of_week='mon', hour='8', minute='0'], next run at: 2026-07-06 08:00:00 +08)" (scheduled at 2026-06-29 08:00:00+08:00)
+2026-06-29 08:00:00,005 [INFO] scheduler: Running ex-dividend check
+2026-06-29 08:00:01,995 [INFO] apscheduler.executors.default: Job "job_ex_dividend_check (trigger: cron[day_of_week='mon', hour='8', minute='0'], next run at: 2026-07-06 08:00:00 +08)" executed successfully
+2026-06-29 08:00:04,123 [INFO] apscheduler.executors.default: Job "job_daily_report (trigger: cron[hour='8', minute='0'], next run at: 2026-06-30 08:00:00 +08)" executed successfully
+2026-06-29 09:00:00,000 [INFO] apscheduler.executors.default: Running job "job_hourly_price_alerts (trigger: cron[day_of_week='mon-fri', hour='9-17', minute='0'], next run at: 2026-06-29 10:00:00 +08)" (scheduled at 2026-06-29 09:00:00+08:00)
+2026-06-29 09:00:00,001 [INFO] scheduler: Running hourly price check
+2026-06-29 09:00:01,900 [INFO] apscheduler.executors.default: Job "job_hourly_price_alerts (trigger: cron[day_of_week='mon-fri', hour='9-17', minute='0'], next run at: 2026-06-29 10:00:00 +08)" executed successfully
+2026-06-29 10:00:00,001 [INFO] apscheduler.executors.default: Running job "job_hourly_price_alerts (trigger: cron[day_of_week='mon-fri', hour='9-17', minute='0'], next run at: 2026-06-29 11:00:00 +08)" (scheduled at 2026-06-29 10:00:00+08:00)
+2026-06-29 10:00:00,001 [INFO] scheduler: Running hourly price check
+2026-06-29 10:00:01,776 [INFO] apscheduler.executors.default: Job "job_hourly_price_alerts (trigger: cron[day_of_week='mon-fri', hour='9-17', minute='0'], next run at: 2026-06-29 11:00:00 +08)" executed successfully
+2026-06-29 11:00:00,000 [INFO] apscheduler.executors.default: Running job "job_hourly_price_alerts (trigger: cron[day_of_week='mon-fri', hour='9-17', minute='0'], next run at: 2026-06-29 12:00:00 +08)" (scheduled at 2026-06-29 11:00:00+08:00)
+2026-06-29 11:00:00,001 [INFO] scheduler: Running hourly price check
+2026-06-29 11:00:02,854 [INFO] apscheduler.executors.default: Job "job_hourly_price_alerts (trigger: cron[day_of_week='mon-fri', hour='9-17', minute='0'], next run at: 2026-06-29 12:00:00 +08)" executed successfully
+2026-06-29 12:00:00,001 [INFO] apscheduler.executors.default: Running job "job_hourly_price_alerts (trigger: cron[day_of_week='mon-fri', hour='9-17', minute='0'], next run at: 2026-06-29 13:00:00 +08)" (scheduled at 2026-06-29 12:00:00+08:00)
+2026-06-29 12:00:00,001 [INFO] scheduler: Running hourly price check
+2026-06-29 12:00:02,042 [INFO] apscheduler.executors.default: Job "job_hourly_price_alerts (trigger: cron[day_of_week='mon-fri', hour='9-17', minute='0'], next run at: 2026-06-29 13:00:00 +08)" executed successfully
+2026-06-29 13:00:00,001 [INFO] apscheduler.executors.default: Running job "job_hourly_price_alerts (trigger: cron[day_of_week='mon-fri', hour='9-17', minute='0'], next run at: 2026-06-29 14:00:00 +08)" (scheduled at 2026-06-29 13:00:00+08:00)
+2026-06-29 13:00:00,002 [INFO] scheduler: Running hourly price check
+2026-06-29 13:00:02,301 [INFO] apscheduler.executors.default: Job "job_hourly_price_alerts (trigger: cron[day_of_week='mon-fri', hour='9-17', minute='0'], next run at: 2026-06-29 14:00:00 +08)" executed successfully
+2026-06-29 14:00:00,001 [INFO] apscheduler.executors.default: Running job "job_hourly_price_alerts (trigger: cron[day_of_week='mon-fri', hour='9-17', minute='0'], next run at: 2026-06-29 15:00:00 +08)" (scheduled at 2026-06-29 14:00:00+08:00)
+2026-06-29 14:00:00,002 [INFO] scheduler: Running hourly price check
+2026-06-29 14:00:01,971 [INFO] apscheduler.executors.default: Job "job_hourly_price_alerts (trigger: cron[day_of_week='mon-fri', hour='9-17', minute='0'], next run at: 2026-06-29 15:00:00 +08)" executed successfully
+2026-06-29 15:00:00,001 [INFO] apscheduler.executors.default: Running job "job_hourly_price_alerts (trigger: cron[day_of_week='mon-fri', hour='9-17', minute='0'], next run at: 2026-06-29 16:00:00 +08)" (scheduled at 2026-06-29 15:00:00+08:00)
+2026-06-29 15:00:00,002 [INFO] scheduler: Running hourly price check
+2026-06-29 15:00:01,806 [INFO] apscheduler.executors.default: Job "job_hourly_price_alerts (trigger: cron[day_of_week='mon-fri', hour='9-17', minute='0'], next run at: 2026-06-29 16:00:00 +08)" executed successfully
+2026-06-29 16:00:00,001 [INFO] apscheduler.executors.default: Running job "job_hourly_price_alerts (trigger: cron[day_of_week='mon-fri', hour='9-17', minute='0'], next run at: 2026-06-29 17:00:00 +08)" (scheduled at 2026-06-29 16:00:00+08:00)
+2026-06-29 16:00:00,001 [INFO] scheduler: Running hourly price check
+2026-06-29 16:00:02,430 [INFO] apscheduler.executors.default: Job "job_hourly_price_alerts (trigger: cron[day_of_week='mon-fri', hour='9-17', minute='0'], next run at: 2026-06-29 17:00:00 +08)" executed successfully
+2026-06-29 17:00:00,001 [INFO] apscheduler.executors.default: Running job "job_hourly_price_alerts (trigger: cron[day_of_week='mon-fri', hour='9-17', minute='0'], next run at: 2026-06-30 09:00:00 +08)" (scheduled at 2026-06-29 17:00:00+08:00)
+2026-06-29 17:00:00,001 [INFO] scheduler: Running hourly price check
+2026-06-29 17:00:02,149 [INFO] apscheduler.executors.default: Job "job_hourly_price_alerts (trigger: cron[day_of_week='mon-fri', hour='9-17', minute='0'], next run at: 2026-06-30 09:00:00 +08)" executed successfully
+2026-06-30 00:00:00,002 [INFO] apscheduler.executors.default: Running job "job_midnight_snapshot (trigger: cron[hour='0', minute='0'], next run at: 2026-07-01 00:00:00 +08)" (scheduled at 2026-06-30 00:00:00+08:00)
+2026-06-30 00:00:00,010 [INFO] scheduler: Running midnight Obsidian snapshot
+2026-06-30 00:00:04,759 [INFO] apscheduler.executors.default: Job "job_midnight_snapshot (trigger: cron[hour='0', minute='0'], next run at: 2026-07-01 00:00:00 +08)" executed successfully
+2026-06-30 08:00:00,001 [INFO] apscheduler.executors.default: Running job "job_daily_report (trigger: cron[hour='8', minute='0'], next run at: 2026-07-01 08:00:00 +08)" (scheduled at 2026-06-30 08:00:00+08:00)
+2026-06-30 08:00:00,003 [INFO] scheduler: Running daily report
+2026-06-30 08:00:02,708 [INFO] apscheduler.executors.default: Job "job_daily_report (trigger: cron[hour='8', minute='0'], next run at: 2026-07-01 08:00:00 +08)" executed successfully
+2026-06-30 09:00:00,001 [INFO] apscheduler.executors.default: Running job "job_hourly_price_alerts (trigger: cron[day_of_week='mon-fri', hour='9-17', minute='0'], next run at: 2026-06-30 10:00:00 +08)" (scheduled at 2026-06-30 09:00:00+08:00)
+2026-06-30 09:00:00,002 [INFO] scheduler: Running hourly price check
+2026-06-30 09:00:01,760 [INFO] apscheduler.executors.default: Job "job_hourly_price_alerts (trigger: cron[day_of_week='mon-fri', hour='9-17', minute='0'], next run at: 2026-06-30 10:00:00 +08)" executed successfully
+2026-06-30 10:12:06,335 [INFO] __main__: Investment Monitoring Agent starting
+2026-06-30 10:12:12,115 [ERROR] telegram_utils: Failed to send Telegram message: ('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))
+2026-06-30 10:12:12,115 [WARNING] __main__: Telegram ping failed — messages will not be delivered
+2026-06-30 10:12:18,148 [ERROR] telegram_utils: Failed to send Telegram message: ('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))
+2026-06-30 10:12:18,149 [INFO] apscheduler.scheduler: Adding job tentatively -- it will be properly scheduled when the scheduler starts
+2026-06-30 10:12:18,149 [INFO] apscheduler.scheduler: Adding job tentatively -- it will be properly scheduled when the scheduler starts
+2026-06-30 10:12:18,149 [INFO] apscheduler.scheduler: Adding job tentatively -- it will be properly scheduled when the scheduler starts
+2026-06-30 10:12:18,150 [INFO] apscheduler.scheduler: Adding job tentatively -- it will be properly scheduled when the scheduler starts
+2026-06-30 10:12:18,150 [INFO] apscheduler.scheduler: Adding job tentatively -- it will be properly scheduled when the scheduler starts
+2026-06-30 10:12:18,150 [INFO] __main__: Scheduler created. Jobs: ['daily_report', 'hourly_price_alerts', 'ex_dividend_check', 'weekly_summary', 'midnight_snapshot']
+2026-06-30 10:12:18,150 [INFO] apscheduler.scheduler: Added job "job_daily_report" to job store "default"
+2026-06-30 10:12:18,150 [INFO] apscheduler.scheduler: Added job "job_hourly_price_alerts" to job store "default"
+2026-06-30 10:12:18,151 [INFO] apscheduler.scheduler: Added job "job_ex_dividend_check" to job store "default"
+2026-06-30 10:12:18,151 [INFO] apscheduler.scheduler: Added job "job_weekly_summary" to job store "default"
+2026-06-30 10:12:18,151 [INFO] apscheduler.scheduler: Added job "job_midnight_snapshot" to job store "default"
+2026-06-30 10:12:18,151 [INFO] apscheduler.scheduler: Scheduler started
+2026-06-30 11:00:00,000 [INFO] apscheduler.executors.default: Running job "job_hourly_price_alerts (trigger: cron[day_of_week='mon-fri', hour='9-17', minute='0'], next run at: 2026-06-30 11:00:00 +08)" (scheduled at 2026-06-30 11:00:00+08:00)
+2026-06-30 11:00:00,001 [INFO] scheduler: Running hourly price check
+2026-06-30 11:00:17,329 [ERROR] yfinance: $5176.KL: possibly delisted; no price data found  (1d 1927-07-25 -> 2026-06-30)
+2026-06-30 11:00:17,330 [ERROR] fetcher: Error fetching dividends for 5176.KL: 'NoneType' object has no attribute 'empty'
+2026-06-30 11:00:47,333 [ERROR] fetcher: Error fetching ex-dividend date for 5176.KL: Failed to perform, curl: (28) Operation timed out after 30002 milliseconds with 0 bytes received. See https://curl.se/libcurl/c/libcurl-errors.html first for more details.
+2026-06-30 11:00:57,639 [ERROR] yfinance: $5106.KL: possibly delisted; no price data found  (1d 1927-07-25 -> 2026-06-30)
+2026-06-30 11:00:57,640 [ERROR] fetcher: Error fetching dividends for 5106.KL: 'NoneType' object has no attribute 'empty'
+2026-06-30 11:01:12,039 [INFO] apscheduler.executors.default: Job "job_hourly_price_alerts (trigger: cron[day_of_week='mon-fri', hour='9-17', minute='0'], next run at: 2026-06-30 12:00:00 +08)" executed successfully
+2026-06-30 12:00:00,001 [INFO] apscheduler.executors.default: Running job "job_hourly_price_alerts (trigger: cron[day_of_week='mon-fri', hour='9-17', minute='0'], next run at: 2026-06-30 13:00:00 +08)" (scheduled at 2026-06-30 12:00:00+08:00)
+2026-06-30 12:00:00,002 [INFO] scheduler: Running hourly price check
+2026-06-30 12:00:06,121 [INFO] apscheduler.executors.default: Job "job_hourly_price_alerts (trigger: cron[day_of_week='mon-fri', hour='9-17', minute='0'], next run at: 2026-06-30 13:00:00 +08)" executed successfully
+2026-06-30 13:00:00,000 [INFO] apscheduler.executors.default: Running job "job_hourly_price_alerts (trigger: cron[day_of_week='mon-fri', hour='9-17', minute='0'], next run at: 2026-06-30 14:00:00 +08)" (scheduled at 2026-06-30 13:00:00+08:00)
+2026-06-30 13:00:00,001 [INFO] scheduler: Running hourly price check
+2026-06-30 13:00:01,866 [INFO] apscheduler.executors.default: Job "job_hourly_price_alerts (trigger: cron[day_of_week='mon-fri', hour='9-17', minute='0'], next run at: 2026-06-30 14:00:00 +08)" executed successfully
+2026-06-30 14:00:00,001 [INFO] apscheduler.executors.default: Running job "job_hourly_price_alerts (trigger: cron[day_of_week='mon-fri', hour='9-17', minute='0'], next run at: 2026-06-30 15:00:00 +08)" (scheduled at 2026-06-30 14:00:00+08:00)
+2026-06-30 14:00:00,001 [INFO] scheduler: Running hourly price check
+2026-06-30 14:00:07,157 [INFO] apscheduler.executors.default: Job "job_hourly_price_alerts (trigger: cron[day_of_week='mon-fri', hour='9-17', minute='0'], next run at: 2026-06-30 15:00:00 +08)" executed successfully
+2026-06-30 15:00:00,000 [INFO] apscheduler.executors.default: Running job "job_hourly_price_alerts (trigger: cron[day_of_week='mon-fri', hour='9-17', minute='0'], next run at: 2026-06-30 16:00:00 +08)" (scheduled at 2026-06-30 15:00:00+08:00)
+2026-06-30 15:00:00,001 [INFO] scheduler: Running hourly price check
+2026-06-30 15:00:02,210 [INFO] apscheduler.executors.default: Job "job_hourly_price_alerts (trigger: cron[day_of_week='mon-fri', hour='9-17', minute='0'], next run at: 2026-06-30 16:00:00 +08)" executed successfully
+2026-06-30 16:00:00,001 [INFO] apscheduler.executors.default: Running job "job_hourly_price_alerts (trigger: cron[day_of_week='mon-fri', hour='9-17', minute='0'], next run at: 2026-06-30 17:00:00 +08)" (scheduled at 2026-06-30 16:00:00+08:00)
+2026-06-30 16:00:00,001 [INFO] scheduler: Running hourly price check
+2026-06-30 16:00:07,366 [INFO] apscheduler.executors.default: Job "job_hourly_price_alerts (trigger: cron[day_of_week='mon-fri', hour='9-17', minute='0'], next run at: 2026-06-30 17:00:00 +08)" executed successfully
+2026-06-30 17:00:00,001 [INFO] apscheduler.executors.default: Running job "job_hourly_price_alerts (trigger: cron[day_of_week='mon-fri', hour='9-17', minute='0'], next run at: 2026-07-01 09:00:00 +08)" (scheduled at 2026-06-30 17:00:00+08:00)
+2026-06-30 17:00:00,002 [INFO] scheduler: Running hourly price check
+2026-06-30 17:00:07,397 [INFO] apscheduler.executors.default: Job "job_hourly_price_alerts (trigger: cron[day_of_week='mon-fri', hour='9-17', minute='0'], next run at: 2026-07-01 09:00:00 +08)" executed successfully
+2026-07-01 00:00:00,001 [INFO] apscheduler.executors.default: Running job "job_midnight_snapshot (trigger: cron[hour='0', minute='0'], next run at: 2026-07-02 00:00:00 +08)" (scheduled at 2026-07-01 00:00:00+08:00)
+2026-07-01 00:00:00,002 [INFO] scheduler: Running midnight Obsidian snapshot
+2026-07-01 00:00:02,070 [INFO] apscheduler.executors.default: Job "job_midnight_snapshot (trigger: cron[hour='0', minute='0'], next run at: 2026-07-02 00:00:00 +08)" executed successfully
+2026-07-01 08:00:00,001 [INFO] apscheduler.executors.default: Running job "job_daily_report (trigger: cron[hour='8', minute='0'], next run at: 2026-07-02 08:00:00 +08)" (scheduled at 2026-07-01 08:00:00+08:00)
+2026-07-01 08:00:00,002 [INFO] scheduler: Running daily report
+2026-07-01 08:00:02,448 [INFO] apscheduler.executors.default: Job "job_daily_report (trigger: cron[hour='8', minute='0'], next run at: 2026-07-02 08:00:00 +08)" executed successfully
+2026-07-01 09:00:00,001 [INFO] apscheduler.executors.default: Running job "job_hourly_price_alerts (trigger: cron[day_of_week='mon-fri', hour='9-17', minute='0'], next run at: 2026-07-01 10:00:00 +08)" (scheduled at 2026-07-01 09:00:00+08:00)
+2026-07-01 09:00:00,002 [INFO] scheduler: Running hourly price check
+2026-07-01 09:00:01,858 [INFO] apscheduler.executors.default: Job "job_hourly_price_alerts (trigger: cron[day_of_week='mon-fri', hour='9-17', minute='0'], next run at: 2026-07-01 10:00:00 +08)" executed successfully
+2026-07-01 10:00:00,001 [INFO] apscheduler.executors.default: Running job "job_hourly_price_alerts (trigger: cron[day_of_week='mon-fri', hour='9-17', minute='0'], next run at: 2026-07-01 11:00:00 +08)" (scheduled at 2026-07-01 10:00:00+08:00)
+2026-07-01 10:00:00,001 [INFO] scheduler: Running hourly price check
+2026-07-01 10:00:01,982 [INFO] apscheduler.executors.default: Job "job_hourly_price_alerts (trigger: cron[day_of_week='mon-fri', hour='9-17', minute='0'], next run at: 2026-07-01 11:00:00 +08)" executed successfully
+2026-07-01 11:00:00,001 [INFO] apscheduler.executors.default: Running job "job_hourly_price_alerts (trigger: cron[day_of_week='mon-fri', hour='9-17', minute='0'], next run at: 2026-07-01 12:00:00 +08)" (scheduled at 2026-07-01 11:00:00+08:00)
+2026-07-01 11:00:00,002 [INFO] scheduler: Running hourly price check
+2026-07-01 11:00:02,097 [INFO] apscheduler.executors.default: Job "job_hourly_price_alerts (trigger: cron[day_of_week='mon-fri', hour='9-17', minute='0'], next run at: 2026-07-01 12:00:00 +08)" executed successfully
+2026-07-01 12:00:00,001 [INFO] apscheduler.executors.default: Running job "job_hourly_price_alerts (trigger: cron[day_of_week='mon-fri', hour='9-17', minute='0'], next run at: 2026-07-01 13:00:00 +08)" (scheduled at 2026-07-01 12:00:00+08:00)
+2026-07-01 12:00:00,002 [INFO] scheduler: Running hourly price check
+2026-07-01 12:00:02,229 [INFO] apscheduler.executors.default: Job "job_hourly_price_alerts (trigger: cron[day_of_week='mon-fri', hour='9-17', minute='0'], next run at: 2026-07-01 13:00:00 +08)" executed successfully
+2026-07-01 13:00:00,001 [INFO] apscheduler.executors.default: Running job "job_hourly_price_alerts (trigger: cron[day_of_week='mon-fri', hour='9-17', minute='0'], next run at: 2026-07-01 14:00:00 +08)" (scheduled at 2026-07-01 13:00:00+08:00)
+2026-07-01 13:00:00,002 [INFO] scheduler: Running hourly price check
+2026-07-01 13:00:02,046 [INFO] apscheduler.executors.default: Job "job_hourly_price_alerts (trigger: cron[day_of_week='mon-fri', hour='9-17', minute='0'], next run at: 2026-07-01 14:00:00 +08)" executed successfully
+2026-07-01 14:00:00,001 [INFO] apscheduler.executors.default: Running job "job_hourly_price_alerts (trigger: cron[day_of_week='mon-fri', hour='9-17', minute='0'], next run at: 2026-07-01 15:00:00 +08)" (scheduled at 2026-07-01 14:00:00+08:00)
+2026-07-01 14:00:00,001 [INFO] scheduler: Running hourly price check
+2026-07-01 14:00:01,987 [INFO] apscheduler.executors.default: Job "job_hourly_price_alerts (trigger: cron[day_of_week='mon-fri', hour='9-17', minute='0'], next run at: 2026-07-01 15:00:00 +08)" executed successfully
+2026-07-01 15:00:00,001 [INFO] apscheduler.executors.default: Running job "job_hourly_price_alerts (trigger: cron[day_of_week='mon-fri', hour='9-17', minute='0'], next run at: 2026-07-01 16:00:00 +08)" (scheduled at 2026-07-01 15:00:00+08:00)
+2026-07-01 15:00:00,002 [INFO] scheduler: Running hourly price check
+2026-07-01 15:00:01,915 [INFO] apscheduler.executors.default: Job "job_hourly_price_alerts (trigger: cron[day_of_week='mon-fri', hour='9-17', minute='0'], next run at: 2026-07-01 16:00:00 +08)" executed successfully
+2026-07-01 16:00:00,000 [INFO] apscheduler.executors.default: Running job "job_hourly_price_alerts (trigger: cron[day_of_week='mon-fri', hour='9-17', minute='0'], next run at: 2026-07-01 17:00:00 +08)" (scheduled at 2026-07-01 16:00:00+08:00)
+2026-07-01 16:00:00,001 [INFO] scheduler: Running hourly price check
+2026-07-01 16:00:01,746 [INFO] apscheduler.executors.default: Job "job_hourly_price_alerts (trigger: cron[day_of_week='mon-fri', hour='9-17', minute='0'], next run at: 2026-07-01 17:00:00 +08)" executed successfully
+2026-07-01 17:00:00,001 [INFO] apscheduler.executors.default: Running job "job_hourly_price_alerts (trigger: cron[day_of_week='mon-fri', hour='9-17', minute='0'], next run at: 2026-07-02 09:00:00 +08)" (scheduled at 2026-07-01 17:00:00+08:00)
+2026-07-01 17:00:00,002 [INFO] scheduler: Running hourly price check
+2026-07-01 17:00:01,943 [INFO] apscheduler.executors.default: Job "job_hourly_price_alerts (trigger: cron[day_of_week='mon-fri', hour='9-17', minute='0'], next run at: 2026-07-02 09:00:00 +08)" executed successfully
+2026-07-02 00:00:00,000 [INFO] apscheduler.executors.default: Running job "job_midnight_snapshot (trigger: cron[hour='0', minute='0'], next run at: 2026-07-03 00:00:00 +08)" (scheduled at 2026-07-02 00:00:00+08:00)
+2026-07-02 00:00:00,009 [INFO] scheduler: Running midnight Obsidian snapshot
+2026-07-02 00:00:02,094 [INFO] apscheduler.executors.default: Job "job_midnight_snapshot (trigger: cron[hour='0', minute='0'], next run at: 2026-07-03 00:00:00 +08)" executed successfully
+2026-07-02 02:12:07,279 [INFO] __main__: Investment Monitoring Agent starting
+2026-07-02 02:12:08,153 [INFO] __main__: Telegram verified
+2026-07-02 02:12:08,972 [INFO] apscheduler.scheduler: Adding job tentatively -- it will be properly scheduled when the scheduler starts
+2026-07-02 02:12:08,972 [INFO] apscheduler.scheduler: Adding job tentatively -- it will be properly scheduled when the scheduler starts
+2026-07-02 02:12:08,972 [INFO] apscheduler.scheduler: Adding job tentatively -- it will be properly scheduled when the scheduler starts
+2026-07-02 02:12:08,972 [INFO] apscheduler.scheduler: Adding job tentatively -- it will be properly scheduled when the scheduler starts
+2026-07-02 02:12:08,973 [INFO] apscheduler.scheduler: Adding job tentatively -- it will be properly scheduled when the scheduler starts
+2026-07-02 02:12:08,973 [INFO] __main__: Scheduler created. Jobs: ['daily_report', 'hourly_price_alerts', 'ex_dividend_check', 'weekly_summary', 'midnight_snapshot']
+2026-07-02 02:12:08,973 [INFO] apscheduler.scheduler: Added job "job_daily_report" to job store "default"
+2026-07-02 02:12:08,973 [INFO] apscheduler.scheduler: Added job "job_hourly_price_alerts" to job store "default"
+2026-07-02 02:12:08,973 [INFO] apscheduler.scheduler: Added job "job_ex_dividend_check" to job store "default"
+2026-07-02 02:12:08,974 [INFO] apscheduler.scheduler: Added job "job_weekly_summary" to job store "default"
+2026-07-02 02:12:08,974 [INFO] apscheduler.scheduler: Added job "job_midnight_snapshot" to job store "default"
+2026-07-02 02:12:08,974 [INFO] apscheduler.scheduler: Scheduler started
+2026-07-02 08:00:00,001 [INFO] apscheduler.executors.default: Running job "job_daily_report (trigger: cron[hour='8', minute='0'], next run at: 2026-07-02 08:00:00 +08)" (scheduled at 2026-07-02 08:00:00+08:00)
+2026-07-02 08:00:00,002 [INFO] scheduler: Running daily report
+2026-07-02 08:00:03,262 [INFO] apscheduler.executors.default: Job "job_daily_report (trigger: cron[hour='8', minute='0'], next run at: 2026-07-03 08:00:00 +08)" executed successfully
+2026-07-02 09:00:00,001 [INFO] apscheduler.executors.default: Running job "job_hourly_price_alerts (trigger: cron[day_of_week='mon-fri', hour='9-17', minute='0'], next run at: 2026-07-02 10:00:00 +08)" (scheduled at 2026-07-02 09:00:00+08:00)
+2026-07-02 09:00:00,001 [INFO] scheduler: Running hourly price check
+2026-07-02 09:00:02,045 [INFO] apscheduler.executors.default: Job "job_hourly_price_alerts (trigger: cron[day_of_week='mon-fri', hour='9-17', minute='0'], next run at: 2026-07-02 10:00:00 +08)" executed successfully
+2026-07-02 10:00:00,001 [INFO] apscheduler.executors.default: Running job "job_hourly_price_alerts (trigger: cron[day_of_week='mon-fri', hour='9-17', minute='0'], next run at: 2026-07-02 11:00:00 +08)" (scheduled at 2026-07-02 10:00:00+08:00)
+2026-07-02 10:00:00,001 [INFO] scheduler: Running hourly price check
+2026-07-02 10:00:01,657 [INFO] apscheduler.executors.default: Job "job_hourly_price_alerts (trigger: cron[day_of_week='mon-fri', hour='9-17', minute='0'], next run at: 2026-07-02 11:00:00 +08)" executed successfully
+2026-07-02 11:00:00,000 [INFO] apscheduler.executors.default: Running job "job_hourly_price_alerts (trigger: cron[day_of_week='mon-fri', hour='9-17', minute='0'], next run at: 2026-07-02 12:00:00 +08)" (scheduled at 2026-07-02 11:00:00+08:00)
+2026-07-02 11:00:00,001 [INFO] scheduler: Running hourly price check
+2026-07-02 11:00:01,907 [INFO] apscheduler.executors.default: Job "job_hourly_price_alerts (trigger: cron[day_of_week='mon-fri', hour='9-17', minute='0'], next run at: 2026-07-02 12:00:00 +08)" executed successfully
+2026-07-02 12:00:00,001 [INFO] apscheduler.executors.default: Running job "job_hourly_price_alerts (trigger: cron[day_of_week='mon-fri', hour='9-17', minute='0'], next run at: 2026-07-02 13:00:00 +08)" (scheduled at 2026-07-02 12:00:00+08:00)
+2026-07-02 12:00:00,001 [INFO] scheduler: Running hourly price check
+2026-07-02 12:00:01,730 [INFO] apscheduler.executors.default: Job "job_hourly_price_alerts (trigger: cron[day_of_week='mon-fri', hour='9-17', minute='0'], next run at: 2026-07-02 13:00:00 +08)" executed successfully
+2026-07-02 13:00:00,001 [INFO] apscheduler.executors.default: Running job "job_hourly_price_alerts (trigger: cron[day_of_week='mon-fri', hour='9-17', minute='0'], next run at: 2026-07-02 14:00:00 +08)" (scheduled at 2026-07-02 13:00:00+08:00)
+2026-07-02 13:00:00,001 [INFO] scheduler: Running hourly price check
+2026-07-02 13:00:01,821 [INFO] apscheduler.executors.default: Job "job_hourly_price_alerts (trigger: cron[day_of_week='mon-fri', hour='9-17', minute='0'], next run at: 2026-07-02 14:00:00 +08)" executed successfully
+2026-07-02 14:00:00,001 [INFO] apscheduler.executors.default: Running job "job_hourly_price_alerts (trigger: cron[day_of_week='mon-fri', hour='9-17', minute='0'], next run at: 2026-07-02 15:00:00 +08)" (scheduled at 2026-07-02 14:00:00+08:00)
+2026-07-02 14:00:00,002 [INFO] scheduler: Running hourly price check
+2026-07-02 14:00:01,741 [INFO] apscheduler.executors.default: Job "job_hourly_price_alerts (trigger: cron[day_of_week='mon-fri', hour='9-17', minute='0'], next run at: 2026-07-02 15:00:00 +08)" executed successfully
+2026-07-02 15:00:00,001 [INFO] apscheduler.executors.default: Running job "job_hourly_price_alerts (trigger: cron[day_of_week='mon-fri', hour='9-17', minute='0'], next run at: 2026-07-02 16:00:00 +08)" (scheduled at 2026-07-02 15:00:00+08:00)
+2026-07-02 15:00:00,001 [INFO] scheduler: Running hourly price check
+2026-07-02 15:00:01,861 [INFO] apscheduler.executors.default: Job "job_hourly_price_alerts (trigger: cron[day_of_week='mon-fri', hour='9-17', minute='0'], next run at: 2026-07-02 16:00:00 +08)" executed successfully
+2026-07-02 16:00:00,001 [INFO] apscheduler.executors.default: Running job "job_hourly_price_alerts (trigger: cron[day_of_week='mon-fri', hour='9-17', minute='0'], next run at: 2026-07-02 17:00:00 +08)" (scheduled at 2026-07-02 16:00:00+08:00)
+2026-07-02 16:00:00,001 [INFO] scheduler: Running hourly price check
+2026-07-02 16:00:01,592 [INFO] apscheduler.executors.default: Job "job_hourly_price_alerts (trigger: cron[day_of_week='mon-fri', hour='9-17', minute='0'], next run at: 2026-07-02 17:00:00 +08)" executed successfully
+2026-07-02 17:00:00,001 [INFO] apscheduler.executors.default: Running job "job_hourly_price_alerts (trigger: cron[day_of_week='mon-fri', hour='9-17', minute='0'], next run at: 2026-07-03 09:00:00 +08)" (scheduled at 2026-07-02 17:00:00+08:00)
+2026-07-02 17:00:00,001 [INFO] scheduler: Running hourly price check
+2026-07-02 17:00:02,006 [INFO] apscheduler.executors.default: Job "job_hourly_price_alerts (trigger: cron[day_of_week='mon-fri', hour='9-17', minute='0'], next run at: 2026-07-03 09:00:00 +08)" executed successfully
+2026-07-02 21:42:59,490 [INFO] apscheduler.scheduler: Scheduler has been shut down
+2026-07-02 21:50:36,904 [INFO] __main__: Investment Monitoring Agent starting
+2026-07-02 21:50:38,472 [INFO] __main__: Telegram verified
+2026-07-02 21:50:39,278 [INFO] apscheduler.scheduler: Adding job tentatively -- it will be properly scheduled when the scheduler starts
+2026-07-02 21:50:39,278 [INFO] apscheduler.scheduler: Adding job tentatively -- it will be properly scheduled when the scheduler starts
+2026-07-02 21:50:39,278 [INFO] apscheduler.scheduler: Adding job tentatively -- it will be properly scheduled when the scheduler starts
+2026-07-02 21:50:39,278 [INFO] apscheduler.scheduler: Adding job tentatively -- it will be properly scheduled when the scheduler starts
+2026-07-02 21:50:39,278 [INFO] apscheduler.scheduler: Adding job tentatively -- it will be properly scheduled when the scheduler starts
+2026-07-02 21:50:39,278 [INFO] __main__: Scheduler created. Jobs: ['daily_report', 'hourly_price_alerts', 'ex_dividend_check', 'weekly_summary', 'midnight_snapshot']
+2026-07-02 21:50:39,279 [INFO] apscheduler.scheduler: Added job "job_daily_report" to job store "default"
+2026-07-02 21:50:39,279 [INFO] apscheduler.scheduler: Added job "job_hourly_price_alerts" to job store "default"
+2026-07-02 21:50:39,279 [INFO] apscheduler.scheduler: Added job "job_ex_dividend_check" to job store "default"
+2026-07-02 21:50:39,279 [INFO] apscheduler.scheduler: Added job "job_weekly_summary" to job store "default"
+2026-07-02 21:50:39,279 [INFO] apscheduler.scheduler: Added job "job_midnight_snapshot" to job store "default"
+2026-07-02 21:50:39,279 [INFO] apscheduler.scheduler: Scheduler started
+2026-07-03 00:00:00,001 [INFO] apscheduler.executors.default: Running job "job_midnight_snapshot (trigger: cron[hour='0', minute='0'], next run at: 2026-07-03 00:00:00 +08)" (scheduled at 2026-07-03 00:00:00+08:00)
+2026-07-03 00:00:00,002 [INFO] scheduler: Running midnight Obsidian snapshot
+2026-07-03 00:00:02,358 [INFO] apscheduler.executors.default: Job "job_midnight_snapshot (trigger: cron[hour='0', minute='0'], next run at: 2026-07-04 00:00:00 +08)" executed successfully
+2026-07-03 00:17:14,517 [INFO] apscheduler.scheduler: Scheduler has been shut down
+2026-07-03 00:18:55,648 [INFO] __main__: ETF Market Tracker starting
+2026-07-03 00:18:56,567 [INFO] __main__: Telegram verified
+2026-07-03 00:18:57,336 [INFO] apscheduler.scheduler: Adding job tentatively -- it will be properly scheduled when the scheduler starts
+2026-07-03 00:18:57,336 [INFO] apscheduler.scheduler: Adding job tentatively -- it will be properly scheduled when the scheduler starts
+2026-07-03 00:18:57,336 [INFO] __main__: Scheduler ready. Jobs: ['daily_report', 'weekly_report']
+2026-07-03 00:18:57,337 [INFO] apscheduler.scheduler: Added job "job_daily_report" to job store "default"
+2026-07-03 00:18:57,338 [INFO] apscheduler.scheduler: Added job "job_weekly_report" to job store "default"
+2026-07-03 00:18:57,338 [INFO] apscheduler.scheduler: Scheduler started
